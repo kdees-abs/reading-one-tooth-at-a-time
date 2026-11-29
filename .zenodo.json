@@ -1,0 +1,12 @@
+{
+  "title": "Reading one tooth at a time: clinician-inspired close-up views for dental landmark detection",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>A controlled comparison of three ways to show a periapical radiograph to the same neural network for locating the cemento-enamel junction (CEJ) and the root apex: the whole radiograph, a crop around one tooth, and the tooth turned upright as a dentist reads it. Same network, training budget and scoring for every view, on the public DenPAR dataset (CC BY 4.0), with tolerances from the annotators' own disagreement, thresholds chosen on validation data and bootstrap confidence intervals. With reference tooth outlines the close-up views did not beat the whole radiograph (CEJ F1 0.76 vs 0.74; apex F1 0.91 vs 0.90); the larger gain seen on private clinical radiographs is reported as numbers only. Includes code, results, figures, a split audit and the clinical annotation protocol.</p><p>The research question, clinical data and decisions are the author's; the code was written and the experiments run by an AI coding assistant under the author's direction.</p>",
+  "creators": [{ "name": "Abbas, Kdes Naji" }],
+  "license": "MIT",
+  "keywords": ["dental radiography", "periapical radiograph", "landmark detection", "cemento-enamel junction", "root apex", "deep learning", "medical imaging", "reproducibility"],
+  "related_identifiers": [
+    { "identifier": "10.5281/zenodo.16645076", "relation": "references", "scheme": "doi", "resource_type": "dataset" }
+  ]
+}
