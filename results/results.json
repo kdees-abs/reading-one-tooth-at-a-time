@@ -1,0 +1,132 @@
+{
+ "split": "test",
+ "radiographs": 200,
+ "tolerance_px": {
+  "cej": 13.8,
+  "apex": 25.1
+ },
+ "methods": {
+  "whole": {
+   "cej": {
+    "threshold_from_val": 0.175,
+    "precision": 0.7664,
+    "recall": 0.7485,
+    "f1": 0.7574,
+    "f1_ci95": [
+     0.7288,
+     0.7866
+    ],
+    "median_error_px": 5.43,
+    "reference_points": 1201
+   },
+   "apex": {
+    "threshold_from_val": 0.15,
+    "precision": 0.9181,
+    "recall": 0.908,
+    "f1": 0.913,
+    "f1_ci95": [
+     0.8974,
+     0.9286
+    ],
+    "median_error_px": 5.99,
+    "reference_points": 913
+   }
+  },
+  "crop": {
+   "cej": {
+    "threshold_from_val": 0.15,
+    "precision": 0.7281,
+    "recall": 0.7469,
+    "f1": 0.7374,
+    "f1_ci95": [
+     0.7079,
+     0.7658
+    ],
+    "median_error_px": 5.88,
+    "reference_points": 1201
+   },
+   "apex": {
+    "threshold_from_val": 0.15,
+    "precision": 0.9406,
+    "recall": 0.8675,
+    "f1": 0.9026,
+    "f1_ci95": [
+     0.8846,
+     0.9192
+    ],
+    "median_error_px": 6.13,
+    "reference_points": 913
+   }
+  },
+  "upright": {
+   "cej": {
+    "threshold_from_val": 0.175,
+    "precision": 0.7517,
+    "recall": 0.7211,
+    "f1": 0.7361,
+    "f1_ci95": [
+     0.7087,
+     0.7642
+    ],
+    "median_error_px": 5.84,
+    "reference_points": 1201
+   },
+   "apex": {
+    "threshold_from_val": 0.15,
+    "precision": 0.9361,
+    "recall": 0.8664,
+    "f1": 0.8999,
+    "f1_ci95": [
+     0.8836,
+     0.9157
+    ],
+    "median_error_px": 6.37,
+    "reference_points": 913
+   }
+  }
+ },
+ "differences": {
+  "crop_minus_whole_cej": {
+   "delta_f1": -0.02,
+   "ci95": [
+    -0.04,
+    -0.0002
+   ]
+  },
+  "crop_minus_whole_apex": {
+   "delta_f1": -0.0104,
+   "ci95": [
+    -0.0231,
+    0.0019
+   ]
+  },
+  "upright_minus_whole_cej": {
+   "delta_f1": -0.0213,
+   "ci95": [
+    -0.0409,
+    -0.0021
+   ]
+  },
+  "upright_minus_whole_apex": {
+   "delta_f1": -0.0131,
+   "ci95": [
+    -0.0267,
+    0.0009
+   ]
+  },
+  "upright_minus_crop_cej": {
+   "delta_f1": -0.0013,
+   "ci95": [
+    -0.0214,
+    0.0193
+   ]
+  },
+  "upright_minus_crop_apex": {
+   "delta_f1": -0.0027,
+   "ci95": [
+    -0.0138,
+    0.0085
+   ]
+  }
+ }
+}
