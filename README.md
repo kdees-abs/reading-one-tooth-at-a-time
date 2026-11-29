@@ -1,5 +1,7 @@
 # Reading one tooth at a time
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24649744.svg)](https://doi.org/10.5281/zenodo.24649744)
+
 **Clinician-inspired close-up views for landmark detection on periapical radiographs**
 
 A dentist does not read a periapical radiograph all at once. They look at one tooth, mentally turn it upright, and
@@ -184,6 +186,11 @@ tests/                  unit tests (no data needed)
 This work is part of **KDESMILE**, a clinical decision-support platform for dentistry that I am developing: an
 annotation workspace, radiograph models, a safety-constrained clinical reasoning layer and CBCT planning. The platform
 itself and its clinical data are not part of this repository.
+
+## How to cite
+
+> Abbas, K. N. (2026). *Reading one tooth at a time: clinician-inspired close-up views for dental landmark detection*
+> (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24649744
 
 ## Data and licence
 

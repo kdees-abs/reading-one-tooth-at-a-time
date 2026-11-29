@@ -4,6 +4,8 @@ title: "Reading one tooth at a time: clinician-inspired close-up views for denta
 authors:
   - family-names: "Abbas"
     given-names: "Kdes Naji"
+version: "1.0.0"
+doi: "10.5281/zenodo.24649744"
 date-released: 2026-11-29
 license: MIT
 repository-code: "https://github.com/kdees-abs/reading-one-tooth-at-a-time"
